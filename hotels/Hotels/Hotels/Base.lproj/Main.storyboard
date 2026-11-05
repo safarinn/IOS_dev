@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Hotels" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="140" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-table">
+                                <rect key="frame" x="0.0" y="124" width="440" height="764"/>
+                                <color key="backgroundColor" name="HotelBackground"/>
+                                <prototypes>
+                                    <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="HotelCell" rowHeight="126" id="hotel-cell" customClass="HotelCell" customModule="Hotels" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="440" height="126"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="hotel-cell" id="hotel-content">
+                                            <rect key="frame" x="0.0" y="0.0" width="440" height="126"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            <subviews>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-card" userLabel="Card View">
+                                                    <rect key="frame" x="12" y="6" width="416" height="114"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-stack">
+                                                            <rect key="frame" x="12" y="12" width="392" height="90"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" image="hotel_b7r0" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-photo">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="90" height="90"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="90" id="photo-h"/>
+                                                                        <constraint firstAttribute="width" constant="90" id="photo-w"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-text">
+                                                                    <rect key="frame" x="102" y="12.333333333333336" width="290" height="65.333333333333314"/>
+                                                                    <subviews>
+                                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rixos Water World Aktau" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-name">
+                                                                            <rect key="frame" x="0.0" y="0.0" width="200.66666666666666" height="20.333333333333332"/>
+                                                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                                                        </label>
+                                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Казахстан • 190 $ / ночь" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-detail">
+                                                                            <rect key="frame" x="0.0" y="26.333333333333329" width="162" height="17"/>
+                                                                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                            <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                        </label>
+                                                                        <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-stars">
+                                                                            <rect key="frame" x="0.0" y="49.333333333333343" width="96" height="16"/>
+                                                                            <subviews>
+                                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-star1">
+                                                                                    <rect key="frame" x="0.0" y="-0.33333333333333215" width="16" height="15.666666666666664"/>
+                                                                                    <color key="tintColor" systemColor="systemYellowColor"/>
+                                                                                    <constraints>
+                                                                                        <constraint firstAttribute="height" constant="16" id="star1-h"/>
+                                                                                        <constraint firstAttribute="width" constant="16" id="star1-w"/>
+                                                                                    </constraints>
+                                                                                </imageView>
+                                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-star2">
+                                                                                    <rect key="frame" x="20" y="-0.33333333333333215" width="16" height="15.666666666666664"/>
+                                                                                    <color key="tintColor" systemColor="systemYellowColor"/>
+                                                                                    <constraints>
+                                                                                        <constraint firstAttribute="height" constant="16" id="star2-h"/>
+                                                                                        <constraint firstAttribute="width" constant="16" id="star2-w"/>
+                                                                                    </constraints>
+                                                                                </imageView>
+                                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-star3">
+                                                                                    <rect key="frame" x="40" y="-0.33333333333333215" width="16" height="15.666666666666664"/>
+                                                                                    <color key="tintColor" systemColor="systemYellowColor"/>
+                                                                                    <constraints>
+                                                                                        <constraint firstAttribute="height" constant="16" id="star3-h"/>
+                                                                                        <constraint firstAttribute="width" constant="16" id="star3-w"/>
+                                                                                    </constraints>
+                                                                                </imageView>
+                                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-star4">
+                                                                                    <rect key="frame" x="60" y="-0.33333333333333215" width="16" height="15.666666666666664"/>
+                                                                                    <color key="tintColor" systemColor="systemYellowColor"/>
+                                                                                    <constraints>
+                                                                                        <constraint firstAttribute="height" constant="16" id="star4-h"/>
+                                                                                        <constraint firstAttribute="width" constant="16" id="star4-w"/>
+                                                                                    </constraints>
+                                                                                </imageView>
+                                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="star" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="hotel-star5">
+                                                                                    <rect key="frame" x="80" y="-0.33333333333333215" width="16" height="15.666666666666664"/>
+                                                                                    <color key="tintColor" systemColor="systemYellowColor"/>
+                                                                                    <constraints>
+                                                                                        <constraint firstAttribute="height" constant="16" id="star5-h"/>
+                                                                                        <constraint firstAttribute="width" constant="16" id="star5-w"/>
+                                                                                    </constraints>
+                                                                                </imageView>
+                                                                            </subviews>
+                                                                        </stackView>
+                                                                    </subviews>
+                                                                </stackView>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                                    <constraints>
+                                                        <constraint firstItem="hotel-stack" firstAttribute="bottom" secondItem="hotel-card" secondAttribute="bottom" constant="-12" id="inner-bottom"/>
+                                                        <constraint firstItem="hotel-stack" firstAttribute="leading" secondItem="hotel-card" secondAttribute="leading" constant="12" id="inner-leading"/>
+                                                        <constraint firstItem="hotel-stack" firstAttribute="top" secondItem="hotel-card" secondAttribute="top" constant="12" id="inner-top"/>
+                                                        <constraint firstItem="hotel-stack" firstAttribute="trailing" secondItem="hotel-card" secondAttribute="trailing" constant="-12" id="inner-trailing"/>
+                                                    </constraints>
+                                                </view>
+                                            </subviews>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <constraints>
+                                                <constraint firstItem="hotel-card" firstAttribute="bottom" secondItem="hotel-content" secondAttribute="bottom" constant="-6" id="outer-bottom"/>
+                                                <constraint firstItem="hotel-card" firstAttribute="leading" secondItem="hotel-content" secondAttribute="leading" constant="12" id="outer-leading"/>
+                                                <constraint firstItem="hotel-card" firstAttribute="top" secondItem="hotel-content" secondAttribute="top" constant="6" id="outer-top"/>
+                                                <constraint firstItem="hotel-card" firstAttribute="trailing" secondItem="hotel-content" secondAttribute="trailing" constant="-12" id="outer-trailing"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <outlet property="cardView" destination="hotel-card" id="out-cardView"/>
+                                            <outlet property="detailsLabel" destination="hotel-detail" id="out-detailsLabel"/>
+                                            <outlet property="hotelImageView" destination="hotel-photo" id="out-hotelImageView"/>
+                                            <outlet property="nameLabel" destination="hotel-name" id="out-nameLabel"/>
+                                            <outlet property="star1" destination="hotel-star1" id="out-star1"/>
+                                            <outlet property="star2" destination="hotel-star2" id="out-star2"/>
+                                            <outlet property="star3" destination="hotel-star3" id="out-star3"/>
+                                            <outlet property="star4" destination="hotel-star4" id="out-star4"/>
+                                            <outlet property="star5" destination="hotel-star5" id="out-star5"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" name="HotelBackground"/>
+                        <constraints>
+                            <constraint firstItem="hotel-table" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="table-bottom"/>
+                            <constraint firstItem="hotel-table" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="table-leading"/>
+                            <constraint firstItem="hotel-table" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="table-top"/>
+                            <constraint firstItem="hotel-table" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="table-trailing"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tableView" destination="hotel-table" id="out-table"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="49.253731343283576" y="99.542334096109826"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="hotel_b7r0" width="1024" height="768"/>
+        <image name="star" catalog="system" width="128" height="116"/>
+        <image name="star.fill" catalog="system" width="128" height="116"/>
+        <namedColor name="HotelBackground">
+            <color red="0.96470588445663452" green="0.94901961088180542" blue="0.92156863212585449" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemGroupedBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
