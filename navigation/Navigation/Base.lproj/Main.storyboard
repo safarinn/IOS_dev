@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="19c-I1-HsS">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="JOj-CF-hq6">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="19c-I1-HsS" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="su0-C3-U8T">
+                        <rect key="frame" x="0.0" y="118" width="393" height="106"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="07T-NX-7GP"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="o0v-yH-Amf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-221" y="72"/>
+        </scene>
+        <!--My favorite footballers-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Navigation" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="100" estimatedRowHeight="100" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="jTk-bT-O5F">
+                                <rect key="frame" x="0.0" y="172" width="393" height="612"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="FavoriteCell" rowHeight="100" id="x2a-wj-l1g" customClass="FavoriteCell" customModule="Navigation" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="100"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="x2a-wj-l1g" id="V7b-nA-aNe">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="100"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Yhq-Rj-Cfj">
+                                                    <rect key="frame" x="16" y="10" width="56" height="80"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="80" id="29z-s1-NLG"/>
+                                                        <constraint firstAttribute="width" constant="56" id="LHG-cp-Qon"/>
+                                                    </constraints>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K7a-ye-gO6">
+                                                    <rect key="frame" x="88" y="40" width="289" height="20.333333333333329"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="Yhq-Rj-Cfj" firstAttribute="leading" secondItem="V7b-nA-aNe" secondAttribute="leading" constant="16" id="0gl-EV-hLL"/>
+                                                <constraint firstItem="Yhq-Rj-Cfj" firstAttribute="centerY" secondItem="V7b-nA-aNe" secondAttribute="centerY" id="Yys-iq-Gtt"/>
+                                                <constraint firstAttribute="trailing" secondItem="K7a-ye-gO6" secondAttribute="trailing" constant="16" id="fix-label-trailing"/>
+                                                <constraint firstItem="K7a-ye-gO6" firstAttribute="leading" secondItem="Yhq-Rj-Cfj" secondAttribute="trailing" constant="16" id="jcT-Sk-aVM"/>
+                                                <constraint firstItem="K7a-ye-gO6" firstAttribute="centerY" secondItem="V7b-nA-aNe" secondAttribute="centerY" id="ktG-qw-sbv"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="playerImage" destination="Yhq-Rj-Cfj" id="qMx-ha-zwV"/>
+                                            <outlet property="titleLabel" destination="K7a-ye-gO6" id="neV-nq-FnM"/>
+                                            <segue destination="Bc5-XL-wN3" kind="show" identifier="showDetail" id="1vb-C7-LO8"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="fix-data-source"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="jTk-bT-O5F" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="0d9-nH-WGT"/>
+                            <constraint firstItem="jTk-bT-O5F" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="3zv-c2-qN7"/>
+                            <constraint firstItem="jTk-bT-O5F" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="OLG-aE-dlO"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="jTk-bT-O5F" secondAttribute="bottom" id="jCC-ZW-9hr"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="My favorite footballers" id="j2D-VA-cGc"/>
+                    <connections>
+                        <outlet property="tableView" destination="jTk-bT-O5F" id="4gj-Ha-bkP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="511" y="58"/>
+        </scene>
+        <!--Detail View Controller-->
+        <scene sceneID="rfK-tc-kD5">
+            <objects>
+                <viewController id="Bc5-XL-wN3" customClass="DetailViewController" customModule="Navigation" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qQL-Nf-6ml">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ITm-d2-PdJ">
+                                <rect key="frame" x="0.0" y="172" width="393" height="612"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="UaD-0Z-ttB">
+                                        <rect key="frame" x="20" y="20" width="353" height="487"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="dt-photo">
+                                                <rect key="frame" x="0.0" y="0.0" width="353" height="280"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="280" id="dt-photo-height"/>
+                                                </constraints>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Football Player" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="dt-name">
+                                                <rect key="frame" x="0.0" y="296" width="353" height="33.666666666666686"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="28"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Country • Position" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="dt-sub">
+                                                <rect key="frame" x="0.0" y="345.66666666666663" width="353" height="20.333333333333314"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            </label>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="dt-stars">
+                                                <rect key="frame" x="0.0" y="382" width="353" height="28"/>
+                                                <subviews>
+                                                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="dt-star-0">
+                                                        <rect key="frame" x="0.0" y="-0.33333333333333215" width="64.333333333333329" height="27.666666666666664"/>
+                                                        <color key="tintColor" red="1" green="0.75" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </imageView>
+                                                    <imageView userInteractionEnabled="NO" tag="1" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="dt-star-1">
+                                                        <rect key="frame" x="72.333333333333329" y="-0.33333333333333215" width="63.999999999999986" height="27.666666666666664"/>
+                                                        <color key="tintColor" red="1" green="0.75" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </imageView>
+                                                    <imageView userInteractionEnabled="NO" tag="2" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="dt-star-2">
+                                                        <rect key="frame" x="144.33333333333334" y="-0.33333333333333215" width="64.333333333333343" height="27.666666666666664"/>
+                                                        <color key="tintColor" red="1" green="0.75" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </imageView>
+                                                    <imageView userInteractionEnabled="NO" tag="3" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="dt-star-3">
+                                                        <rect key="frame" x="216.66666666666666" y="-0.33333333333333215" width="63.999999999999972" height="27.666666666666664"/>
+                                                        <color key="tintColor" red="1" green="0.75" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </imageView>
+                                                    <imageView userInteractionEnabled="NO" tag="4" contentMode="scaleAspectFit" image="star.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="dt-star-4">
+                                                        <rect key="frame" x="288.66666666666669" y="-0.33333333333333215" width="64.333333333333314" height="27.666666666666664"/>
+                                                        <color key="tintColor" red="1" green="0.75" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    </imageView>
+                                                </subviews>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="28" id="dt-stars-height"/>
+                                                </constraints>
+                                            </stackView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Player description will appear here. Learn about their skills and playing style. Discover what makes this footballer special." lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="dt-desc">
+                                                <rect key="frame" x="0.0" y="426" width="353" height="61"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="pUz-ts-fYz" firstAttribute="bottom" secondItem="UaD-0Z-ttB" secondAttribute="bottom" constant="20" id="dt-bottom"/>
+                                    <constraint firstItem="UaD-0Z-ttB" firstAttribute="leading" secondItem="pUz-ts-fYz" secondAttribute="leading" constant="20" id="dt-leading"/>
+                                    <constraint firstItem="UaD-0Z-ttB" firstAttribute="top" secondItem="pUz-ts-fYz" secondAttribute="top" constant="20" id="dt-top"/>
+                                    <constraint firstItem="pUz-ts-fYz" firstAttribute="trailing" secondItem="UaD-0Z-ttB" secondAttribute="trailing" constant="20" id="dt-trailing"/>
+                                    <constraint firstItem="UaD-0Z-ttB" firstAttribute="width" secondItem="grA-LG-rwg" secondAttribute="width" constant="-40" id="dt-width"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="pUz-ts-fYz"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="grA-LG-rwg"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="lax-9k-gQX"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ITm-d2-PdJ" firstAttribute="leading" secondItem="lax-9k-gQX" secondAttribute="leading" id="2gy-Db-Lsk"/>
+                            <constraint firstItem="lax-9k-gQX" firstAttribute="trailing" secondItem="ITm-d2-PdJ" secondAttribute="trailing" id="4b3-Yi-E2M"/>
+                            <constraint firstItem="lax-9k-gQX" firstAttribute="bottom" secondItem="ITm-d2-PdJ" secondAttribute="bottom" id="5eI-XJ-2fu"/>
+                            <constraint firstItem="ITm-d2-PdJ" firstAttribute="top" secondItem="lax-9k-gQX" secondAttribute="top" id="MXT-42-oNV"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" largeTitleDisplayMode="never" id="dt-nav"/>
+                    <connections>
+                        <outlet property="descriptionLabel" destination="dt-desc" id="dt-out-descriptionLabel"/>
+                        <outlet property="playerImage" destination="dt-photo" id="dt-out-playerImage"/>
+                        <outlet property="subtitleLabel" destination="dt-sub" id="dt-out-subtitleLabel"/>
+                        <outlet property="titleLabel" destination="dt-name" id="dt-out-titleLabel"/>
+                        <outletCollection property="ratingImageViews" destination="dt-star-0" collectionClass="NSMutableArray" id="dt-out-star-0"/>
+                        <outletCollection property="ratingImageViews" destination="dt-star-1" collectionClass="NSMutableArray" id="dt-out-star-1"/>
+                        <outletCollection property="ratingImageViews" destination="dt-star-2" collectionClass="NSMutableArray" id="dt-out-star-2"/>
+                        <outletCollection property="ratingImageViews" destination="dt-star-3" collectionClass="NSMutableArray" id="dt-out-star-3"/>
+                        <outletCollection property="ratingImageViews" destination="dt-star-4" collectionClass="NSMutableArray" id="dt-out-star-4"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="PWh-wl-GFT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1435.8778625954199" y="90.845070422535215"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="star.fill" catalog="system" width="128" height="116"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
