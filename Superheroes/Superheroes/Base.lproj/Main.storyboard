@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="NAV-ctl-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="NAV-scn-001">
+            <objects>
+                <navigationController id="NAV-ctl-001" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="NAV-bar-001">
+                        <rect key="frame" x="0.0" y="59" width="393" height="96"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="LST-vc-001" kind="relationship" relationship="rootViewController" id="NAV-root-001"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NAV-fr-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-700" y="80"/>
+        </scene>
+        <!--Heroes-->
+        <scene sceneID="LST-scn-001">
+            <objects>
+                <viewController id="LST-vc-001" customClass="HeroesViewController" customModule="Superheroes" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LST-view-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="76" estimatedRowHeight="76" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="LST-table-01">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationWidth="10" reuseIdentifier="HeroCell" rowHeight="76" id="CEL-hero-001" customClass="HeroCell" customModule="Superheroes" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="76"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="CEL-hero-001" id="CEL-cnt-001">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="76"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CEL-card-001" userLabel="Card">
+                                                    <rect key="frame" x="16" y="5" width="361" height="66"/>
+                                                    <subviews>
+                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CEL-badge-01" userLabel="Gender badge">
+                                                            <rect key="frame" x="14" y="13" width="40" height="40"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="CEL-gimg-001" userLabel="Gender icon">
+                                                                    <rect key="frame" x="9" y="9" width="22" height="22"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="22" id="CEL-gimg-w"/>
+                                                                        <constraint firstAttribute="height" constant="22" id="CEL-gimg-h"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                            </subviews>
+                                                            <color key="backgroundColor" systemColor="systemGray5Color"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="40" id="CEL-badge-w"/>
+                                                                <constraint firstAttribute="height" constant="40" id="CEL-badge-h"/>
+                                                                <constraint firstItem="CEL-gimg-001" firstAttribute="centerX" secondItem="CEL-badge-01" secondAttribute="centerX" id="CEL-gimg-cx"/>
+                                                                <constraint firstItem="CEL-gimg-001" firstAttribute="centerY" secondItem="CEL-badge-01" secondAttribute="centerY" id="CEL-gimg-cy"/>
+                                                            </constraints>
+                                                        </view>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hero name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CEL-name-001">
+                                                            <rect key="frame" x="68" y="22.666666666666671" width="83" height="21"/>
+                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                                            <color key="textColor" systemColor="labelColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="chevron.right" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="CEL-chev-001" userLabel="Chevron">
+                                                            <rect key="frame" x="333" y="25" width="12" height="16"/>
+                                                            <color key="tintColor" systemColor="tertiaryLabelColor"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="width" constant="12" id="CEL-chev-w"/>
+                                                                <constraint firstAttribute="height" constant="16" id="CEL-chev-h"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                                    <constraints>
+                                                        <constraint firstItem="CEL-badge-01" firstAttribute="leading" secondItem="CEL-card-001" secondAttribute="leading" constant="14" id="CEL-badge-l"/>
+                                                        <constraint firstItem="CEL-badge-01" firstAttribute="centerY" secondItem="CEL-card-001" secondAttribute="centerY" id="CEL-badge-cy"/>
+                                                        <constraint firstItem="CEL-name-001" firstAttribute="leading" secondItem="CEL-badge-01" secondAttribute="trailing" constant="14" id="CEL-name-l"/>
+                                                        <constraint firstItem="CEL-name-001" firstAttribute="centerY" secondItem="CEL-card-001" secondAttribute="centerY" id="CEL-name-cy"/>
+                                                        <constraint firstItem="CEL-chev-001" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="CEL-name-001" secondAttribute="trailing" constant="8" id="CEL-name-t"/>
+                                                        <constraint firstAttribute="trailing" secondItem="CEL-chev-001" secondAttribute="trailing" constant="16" id="CEL-chev-t"/>
+                                                        <constraint firstItem="CEL-chev-001" firstAttribute="centerY" secondItem="CEL-card-001" secondAttribute="centerY" id="CEL-chev-cy"/>
+                                                    </constraints>
+                                                </view>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="CEL-card-001" firstAttribute="top" secondItem="CEL-cnt-001" secondAttribute="top" constant="5" id="CEL-card-top"/>
+                                                <constraint firstAttribute="bottom" secondItem="CEL-card-001" secondAttribute="bottom" constant="5" id="CEL-card-bot"/>
+                                                <constraint firstItem="CEL-card-001" firstAttribute="leading" secondItem="CEL-cnt-001" secondAttribute="leading" constant="16" id="CEL-card-l"/>
+                                                <constraint firstAttribute="trailing" secondItem="CEL-card-001" secondAttribute="trailing" constant="16" id="CEL-card-t"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <outlet property="cardView" destination="CEL-card-001" id="CEL-out-card"/>
+                                            <outlet property="genderBadge" destination="CEL-badge-01" id="CEL-out-badge"/>
+                                            <outlet property="genderImageView" destination="CEL-gimg-001" id="CEL-out-gimg"/>
+                                            <outlet property="nameLabel" destination="CEL-name-001" id="CEL-out-name"/>
+                                            <segue destination="DET-vc-001" kind="show" identifier="showDetail" id="SEG-detail-01"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="LST-spin-001">
+                                <rect key="frame" x="178" y="407.66666666666669" width="37" height="37"/>
+                            </activityIndicatorView>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Status" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LST-status-1">
+                                <rect key="frame" x="32" y="415.66666666666669" width="329" height="21"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleBody"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LST-safe-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LST-table-01" firstAttribute="top" secondItem="LST-view-001" secondAttribute="top" id="LST-tbl-top"/>
+                            <constraint firstAttribute="bottom" secondItem="LST-table-01" secondAttribute="bottom" id="LST-tbl-bot"/>
+                            <constraint firstItem="LST-table-01" firstAttribute="leading" secondItem="LST-view-001" secondAttribute="leading" id="LST-tbl-l"/>
+                            <constraint firstAttribute="trailing" secondItem="LST-table-01" secondAttribute="trailing" id="LST-tbl-t"/>
+                            <constraint firstItem="LST-spin-001" firstAttribute="centerX" secondItem="LST-view-001" secondAttribute="centerX" id="LST-spin-cx"/>
+                            <constraint firstItem="LST-spin-001" firstAttribute="centerY" secondItem="LST-view-001" secondAttribute="centerY" id="LST-spin-cy"/>
+                            <constraint firstItem="LST-status-1" firstAttribute="centerY" secondItem="LST-view-001" secondAttribute="centerY" id="LST-stat-cy"/>
+                            <constraint firstItem="LST-status-1" firstAttribute="leading" secondItem="LST-view-001" secondAttribute="leading" constant="32" id="LST-stat-l"/>
+                            <constraint firstAttribute="trailing" secondItem="LST-status-1" secondAttribute="trailing" constant="32" id="LST-stat-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Heroes" largeTitleDisplayMode="always" id="LST-nav-001">
+                        <barButtonItem key="rightBarButtonItem" systemItem="refresh" id="LST-reload-1">
+                            <connections>
+                                <action selector="reloadTapped:" destination="LST-vc-001" id="LST-reload-a"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="reloadButton" destination="LST-reload-1" id="LST-out-reload"/>
+                        <outlet property="spinner" destination="LST-spin-001" id="LST-out-spin"/>
+                        <outlet property="statusLabel" destination="LST-status-1" id="LST-out-status"/>
+                        <outlet property="tableView" destination="LST-table-01" id="LST-out-table"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LST-fr-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="100" y="80"/>
+        </scene>
+        <!--Hero Detail-->
+        <scene sceneID="DET-scn-001">
+            <objects>
+                <viewController id="DET-vc-001" customClass="HeroDetailViewController" customModule="Superheroes" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="DET-view-001">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" showsHorizontalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DET-scroll-1">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DET-cont-001" userLabel="Content">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="551"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="DET-image-01" userLabel="Hero image">
+                                                <rect key="frame" x="16" y="8" width="361" height="397"/>
+                                                <color key="backgroundColor" systemColor="systemGray5Color"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" secondItem="DET-image-01" secondAttribute="width" multiplier="1.1" id="DET-img-ratio"/>
+                                                </constraints>
+                                            </imageView>
+                                            <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DET-grad-001" userLabel="Gradient">
+                                                <rect key="frame" x="16" y="206.5" width="361" height="198.5"/>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hero Name" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" minimumScaleFactor="0.59999999999999998" translatesAutoresizingMaskIntoConstraints="NO" id="DET-name-001">
+                                                <rect key="frame" x="36" y="322" width="321" height="41"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="34"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Full name" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DET-full-001">
+                                                <rect key="frame" x="36" y="365" width="321" height="20"/>
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+                                                <color key="textColor" white="1" alpha="0.84999999999999998" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="DET-chips-01" userLabel="Chips">
+                                                <rect key="frame" x="16" y="421" width="200" height="30"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hero" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DET-align-01" customClass="PaddedLabel" customModule="Superheroes" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="0.0" width="60" height="30"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="250" verticalHuggingPriority="251" horizontalCompressionResistancePriority="749" text="Publisher" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DET-pub-0001" customClass="PaddedLabel" customModule="Superheroes" customModuleProvider="target">
+                                                        <rect key="frame" x="68" y="0.0" width="132" height="30"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="DET-seg-0001">
+                                                <rect key="frame" x="16" y="471" width="361" height="32"/>
+                                                <segments>
+                                                    <segment title="Powerstats"/>
+                                                    <segment title="Appearance"/>
+                                                    <segment title="Biography"/>
+                                                </segments>
+                                                <connections>
+                                                    <action selector="segmentChanged:" destination="DET-vc-001" eventType="valueChanged" id="DET-seg-act"/>
+                                                </connections>
+                                            </segmentedControl>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="DET-sect-001" userLabel="Section stack">
+                                                <rect key="frame" x="16" y="519" width="361" height="0.0"/>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="DET-image-01" firstAttribute="top" secondItem="DET-cont-001" secondAttribute="top" constant="8" id="DET-img-top"/>
+                                            <constraint firstItem="DET-image-01" firstAttribute="leading" secondItem="DET-cont-001" secondAttribute="leading" constant="16" id="DET-img-l"/>
+                                            <constraint firstAttribute="trailing" secondItem="DET-image-01" secondAttribute="trailing" constant="16" id="DET-img-t"/>
+                                            <constraint firstItem="DET-grad-001" firstAttribute="leading" secondItem="DET-image-01" secondAttribute="leading" id="DET-grad-l"/>
+                                            <constraint firstItem="DET-grad-001" firstAttribute="trailing" secondItem="DET-image-01" secondAttribute="trailing" id="DET-grad-t"/>
+                                            <constraint firstItem="DET-grad-001" firstAttribute="bottom" secondItem="DET-image-01" secondAttribute="bottom" id="DET-grad-b"/>
+                                            <constraint firstItem="DET-grad-001" firstAttribute="height" secondItem="DET-image-01" secondAttribute="height" multiplier="0.5" id="DET-grad-h"/>
+                                            <constraint firstItem="DET-name-001" firstAttribute="leading" secondItem="DET-image-01" secondAttribute="leading" constant="20" id="DET-name-l"/>
+                                            <constraint firstItem="DET-image-01" firstAttribute="trailing" secondItem="DET-name-001" secondAttribute="trailing" constant="20" id="DET-name-t"/>
+                                            <constraint firstItem="DET-full-001" firstAttribute="top" secondItem="DET-name-001" secondAttribute="bottom" constant="2" id="DET-name-b"/>
+                                            <constraint firstItem="DET-full-001" firstAttribute="leading" secondItem="DET-name-001" secondAttribute="leading" id="DET-full-l"/>
+                                            <constraint firstItem="DET-full-001" firstAttribute="trailing" secondItem="DET-name-001" secondAttribute="trailing" id="DET-full-t"/>
+                                            <constraint firstItem="DET-image-01" firstAttribute="bottom" secondItem="DET-full-001" secondAttribute="bottom" constant="20" id="DET-full-b"/>
+                                            <constraint firstItem="DET-chips-01" firstAttribute="top" secondItem="DET-image-01" secondAttribute="bottom" constant="16" id="DET-chips-top"/>
+                                            <constraint firstItem="DET-chips-01" firstAttribute="leading" secondItem="DET-cont-001" secondAttribute="leading" constant="16" id="DET-chips-l"/>
+                                            <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="DET-chips-01" secondAttribute="trailing" constant="16" id="DET-chips-t"/>
+                                            <constraint firstItem="DET-seg-0001" firstAttribute="top" secondItem="DET-chips-01" secondAttribute="bottom" constant="20" id="DET-seg-top"/>
+                                            <constraint firstItem="DET-seg-0001" firstAttribute="leading" secondItem="DET-cont-001" secondAttribute="leading" constant="16" id="DET-seg-l"/>
+                                            <constraint firstAttribute="trailing" secondItem="DET-seg-0001" secondAttribute="trailing" constant="16" id="DET-seg-t"/>
+                                            <constraint firstItem="DET-sect-001" firstAttribute="top" secondItem="DET-seg-0001" secondAttribute="bottom" constant="16" id="DET-sect-top"/>
+                                            <constraint firstItem="DET-sect-001" firstAttribute="leading" secondItem="DET-cont-001" secondAttribute="leading" constant="16" id="DET-sect-l"/>
+                                            <constraint firstAttribute="trailing" secondItem="DET-sect-001" secondAttribute="trailing" constant="16" id="DET-sect-t"/>
+                                            <constraint firstAttribute="bottom" secondItem="DET-sect-001" secondAttribute="bottom" constant="32" id="DET-sect-b"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="DET-cont-001" firstAttribute="top" secondItem="DET-clg-0001" secondAttribute="top" id="DET-c-top"/>
+                                    <constraint firstItem="DET-cont-001" firstAttribute="bottom" secondItem="DET-clg-0001" secondAttribute="bottom" id="DET-c-bot"/>
+                                    <constraint firstItem="DET-cont-001" firstAttribute="leading" secondItem="DET-clg-0001" secondAttribute="leading" id="DET-c-l"/>
+                                    <constraint firstItem="DET-cont-001" firstAttribute="trailing" secondItem="DET-clg-0001" secondAttribute="trailing" id="DET-c-t"/>
+                                    <constraint firstItem="DET-cont-001" firstAttribute="width" secondItem="DET-flg-0001" secondAttribute="width" id="DET-c-w"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="DET-clg-0001"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="DET-flg-0001"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="DET-safe-001"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="DET-scroll-1" firstAttribute="top" secondItem="DET-view-001" secondAttribute="top" id="DET-s-top"/>
+                            <constraint firstAttribute="bottom" secondItem="DET-scroll-1" secondAttribute="bottom" id="DET-s-bot"/>
+                            <constraint firstItem="DET-scroll-1" firstAttribute="leading" secondItem="DET-view-001" secondAttribute="leading" id="DET-s-l"/>
+                            <constraint firstAttribute="trailing" secondItem="DET-scroll-1" secondAttribute="trailing" id="DET-s-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" largeTitleDisplayMode="never" id="DET-nav-001"/>
+                    <connections>
+                        <outlet property="alignmentLabel" destination="DET-align-01" id="DET-out-align"/>
+                        <outlet property="fullNameLabel" destination="DET-full-001" id="DET-out-full"/>
+                        <outlet property="gradientView" destination="DET-grad-001" id="DET-out-grad"/>
+                        <outlet property="heroImageView" destination="DET-image-01" id="DET-out-img"/>
+                        <outlet property="nameLabel" destination="DET-name-001" id="DET-out-name"/>
+                        <outlet property="publisherLabel" destination="DET-pub-0001" id="DET-out-pub"/>
+                        <outlet property="sectionStack" destination="DET-sect-001" id="DET-out-sect"/>
+                        <outlet property="segmentedControl" destination="DET-seg-0001" id="DET-out-seg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="DET-fr-001" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="900" y="80"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="chevron.right" catalog="system" width="97" height="128"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemGroupedBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray5Color">
+            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tertiaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29999999999999999" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
